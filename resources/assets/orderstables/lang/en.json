@@ -1,0 +1,10 @@
+{
+ "item-caparison-knight-shire": "Knight's caparison (shire horse)",
+ "item-caparison-knight-quarter": "Knight's caparison (quarter horse)",
+ "item-caparison-sergeant-shire": "Sergeant's caparison (shire horse)",
+ "item-caparison-sergeant-quarter": "Sergeant's caparison (quarter horse)",
+ "item-chanfron-shire": "Iron chanfron (shire horse)",
+ "item-chanfron-quarter": "Iron chanfron (quarter horse)",
+ "itemdesc-caparison-*": "Order livery for a warhorse. Worn over the body, under the saddle.",
+ "itemdesc-chanfron-*": "An iron face plate for a warhorse. Cosmetic: it adds no armour."
+}

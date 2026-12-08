@@ -1,0 +1,80 @@
+{
+ "code": "caparison",
+ "variantgroups": [
+  {
+   "code": "livery",
+   "states": [
+    "knight",
+    "sergeant"
+   ]
+  },
+  {
+   "code": "breed",
+   "states": [
+    "shire",
+    "quarter"
+   ]
+  }
+ ],
+ "attributes": {
+  "attachableToEntity": {
+   "categoryCode": "orderbarding-{breed}",
+   "attachedShape": {
+    "base": "orderstables:item/barding/caparison-{breed}"
+   }
+  },
+  "handbook": {
+   "groupBy": [
+    "caparison-*"
+   ]
+  }
+ },
+ "shape": {
+  "base": "orderstables:item/barding/caparison-{breed}-inventory"
+ },
+ "textures": {
+  "cloth": {
+   "base": "orderstables:item/barding/caparison-{livery}"
+  },
+  "trim": {
+   "base": "orderstables:item/barding/trim-red"
+  },
+  "metal": {
+   "base": "orderstables:item/barding/iron"
+  },
+  "leather": {
+   "base": "game:block/leather/plain"
+  }
+ },
+ "maxStackSize": 1,
+ "creativeinventory": {
+  "general": [
+   "*"
+  ],
+  "items": [
+   "*"
+  ]
+ },
+ "heldTpIdleAnimation": "holdbothhands",
+ "guiTransform": {
+  "rotation": {
+   "x": -30,
+   "y": -45,
+   "z": -180
+  },
+  "origin": {
+   "x": 0.5,
+   "y": 0.3,
+   "z": 0.5
+  },
+  "scale": 0.8
+ },
+ "groundTransform": {
+  "origin": {
+   "x": 0.5,
+   "y": 0,
+   "z": 0.5
+  },
+  "scale": 1.5
+ }
+}

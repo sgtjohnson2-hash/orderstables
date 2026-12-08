@@ -1,0 +1,92 @@
+[
+ {
+  "op": "add",
+  "path": "/server/behaviors/3/enabledByType",
+  "value": {
+   "*-wild-*": true,
+   "*": false
+  },
+  "file": "feverstonehorses:entities/land/foal.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ },
+ {
+  "op": "add",
+  "path": "/client/behaviors/6/enabledByType",
+  "value": {
+   "*-wild-*": true,
+   "*": false
+  },
+  "file": "feverstonehorses:entities/land/foal.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ },
+ {
+  "op": "add",
+  "path": "/attributes/cavalryMount",
+  "value": true,
+  "file": "feverstonehorses:entities/land/horse.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ },
+ {
+  "op": "add",
+  "path": "/attributes/mountClassByType",
+  "value": {
+   "*-shire": "destrier",
+   "*-percheron": "destrier",
+   "*-quarter": "courser",
+   "*-arabian": "courser",
+   "*-donkey": "pack"
+  },
+  "file": "feverstonehorses:entities/land/horse.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ },
+ {
+  "op": "add",
+  "path": "/behaviorConfigs/rideableaccessories/wearableSlots/13",
+  "value": {
+   "code": "barding-{type}",
+   "forCategoryCodes": [
+    "orderbarding-{type}"
+   ],
+   "attachmentPointCode": "MidLowerAP"
+  },
+  "file": "feverstonehorses:entities/land/horse.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ },
+ {
+  "op": "add",
+  "path": "/behaviorConfigs/rideableaccessories/wearableSlots/14",
+  "value": {
+   "code": "chanfron-{type}",
+   "forCategoryCodes": [
+    "orderchanfron-{type}"
+   ],
+   "attachmentPointCode": "FaceAP"
+  },
+  "file": "feverstonehorses:entities/land/horse.json",
+  "dependsOn": [
+   {
+    "modid": "feverstonehorses"
+   }
+  ]
+ }
+]

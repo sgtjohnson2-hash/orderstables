@@ -1,0 +1,148 @@
+[
+ {
+  "ingredientPattern": "FFF,FRF,FTF",
+  "width": 3,
+  "height": 3,
+  "ingredients": {
+   "F": {
+    "type": "item",
+    "code": "game:cloth-white",
+    "quantity": 1
+   },
+   "R": {
+    "type": "item",
+    "code": "game:cloth-red",
+    "quantity": 1
+   },
+   "T": {
+    "type": "item",
+    "code": "game:flaxtwine",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:caparison-knight-shire"
+  }
+ },
+ {
+  "ingredientPattern": "FRF,FTF",
+  "width": 3,
+  "height": 2,
+  "ingredients": {
+   "F": {
+    "type": "item",
+    "code": "game:cloth-white",
+    "quantity": 1
+   },
+   "R": {
+    "type": "item",
+    "code": "game:cloth-red",
+    "quantity": 1
+   },
+   "T": {
+    "type": "item",
+    "code": "game:flaxtwine",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:caparison-knight-quarter"
+  }
+ },
+ {
+  "ingredientPattern": "FFF,FRF,FTF",
+  "width": 3,
+  "height": 3,
+  "ingredients": {
+   "F": {
+    "type": "item",
+    "code": "game:cloth-black",
+    "quantity": 1
+   },
+   "R": {
+    "type": "item",
+    "code": "game:cloth-red",
+    "quantity": 1
+   },
+   "T": {
+    "type": "item",
+    "code": "game:flaxtwine",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:caparison-sergeant-shire"
+  }
+ },
+ {
+  "ingredientPattern": "FRF,FTF",
+  "width": 3,
+  "height": 2,
+  "ingredients": {
+   "F": {
+    "type": "item",
+    "code": "game:cloth-black",
+    "quantity": 1
+   },
+   "R": {
+    "type": "item",
+    "code": "game:cloth-red",
+    "quantity": 1
+   },
+   "T": {
+    "type": "item",
+    "code": "game:flaxtwine",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:caparison-sergeant-quarter"
+  }
+ },
+ {
+  "ingredientPattern": "P,L",
+  "width": 1,
+  "height": 2,
+  "ingredients": {
+   "P": {
+    "type": "item",
+    "code": "game:metalplate-iron",
+    "quantity": 1
+   },
+   "L": {
+    "type": "item",
+    "code": "game:leather-normal-plain",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:chanfron-shire"
+  }
+ },
+ {
+  "ingredientPattern": "PL",
+  "width": 2,
+  "height": 1,
+  "ingredients": {
+   "P": {
+    "type": "item",
+    "code": "game:metalplate-iron",
+    "quantity": 1
+   },
+   "L": {
+    "type": "item",
+    "code": "game:leather-normal-plain",
+    "quantity": 1
+   }
+  },
+  "output": {
+   "type": "item",
+   "code": "orderstables:chanfron-quarter"
+  }
+ }
+]

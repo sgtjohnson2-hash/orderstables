@@ -1,0 +1,10 @@
+{
+  "type": "content",
+  "modid": "orderstables",
+  "name": "Order Stables (add-on for Feverstone's Horses)",
+  "version": "0.1.0",
+  "side": "universal",
+  "description": "Add-on for the official Feverstone's Horses 2.4.2: Order caparisons and an iron chanfron for shire and quarter horses, cavalry tags for NPC mods, and the upstream fix that stops tamed foals despawning. Does not modify or redistribute Feverstone's files.",
+  "authors": ["sgtjohnson2-hash"],
+  "dependencies": { "game": "1.22.7", "feverstonehorses": "2.4.2" }
+}
